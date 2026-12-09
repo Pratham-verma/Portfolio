@@ -54,14 +54,20 @@ export function Speaking() {
           defense strategies people can actually use.
         </p>
       </header>
-      <div className="polaroids" data-reveal>
-        {speakingPhotos.map((p, i) => (
-          <figure key={p.src} className="polaroid" style={{ "--r": `${(i % 2 ? 1 : -1) * (1 + (i % 3))}deg` } as React.CSSProperties}>
-            <img src={p.src} alt={p.caption} loading="lazy" />
-            <figcaption className="hand">{p.caption}</figcaption>
-          </figure>
-        ))}
-      </div>
+      <p className="hand polaroids__note" data-reveal>
+        <span>latest</span> manifestation came true: my college invited me back as a guest to share my journey
+      </p>
+      {[speakingPhotos.filter((p) => p.latest), speakingPhotos.filter((p) => !p.latest)].map((group, g) => (
+        <div key={g} className={`polaroids${g ? "" : " polaroids--latest"}`} data-reveal>
+          {group.map((p, i) => (
+            <figure key={p.src} className="polaroid" style={{ "--r": `${(i % 2 ? 1 : -1) * (1 + (i % 3))}deg` } as React.CSSProperties}>
+              {p.latest && <span className="polaroid__new">new</span>}
+              <img src={p.src} alt={p.caption} loading="lazy" />
+              <figcaption className="hand">{p.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      ))}
       <div className="wall" data-reveal>
         <p className="hand wall__note">achievements &amp; events wall 🏆</p>
         <a href={asset("achievements-hd.jpg")} target="_blank" rel="noopener noreferrer" title="Open full size">

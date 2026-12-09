@@ -183,13 +183,16 @@ export const skills = [
 
 export const tools = ["Kali Linux", "Burp Suite", "Nmap", "Wireshark", "Gobuster", "Frida", "Jadx", "adb", "Postman", "Claude Code", "GitHub"];
 
-export const speakingPhotos = [
+export const speakingPhotos: { src: string; caption: string; latest?: boolean }[] = [
+  // latest first: invited back to my college as a guest speaker
+  { src: asset("sp1-web.jpg"), caption: "guest at my college ✨", latest: true },
+  { src: asset("sp2.jpeg"), caption: "sharing my journey", latest: true },
+  { src: asset("sp4.jpeg"), caption: "manifestation came true", latest: true },
   { src: asset("devfest-speaker.png"), caption: "DevFest on stage" },
   { src: asset("devfest-speaker1.png"), caption: "talking AI security" },
   { src: asset("devfest-speaker2.png"), caption: "live demo time" },
   { src: asset("devfest-speaker3.png"), caption: "Q&A with the crowd" },
   { src: asset("devfest-speaker5.png"), caption: "community ❤️" },
-  { src: asset("devfest-speaker6.jpg"), caption: "after the talk" },
 ];
 
 export const certs = [
