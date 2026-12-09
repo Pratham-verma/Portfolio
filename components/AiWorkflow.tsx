@@ -15,12 +15,12 @@ export default function AiWorkflow() {
     <section className="section hide-mobile" id="ai">
       <header className="section__head" data-reveal>
         <p className="eyebrow">03 · how I work</p>
-        <h2 className="section__title">
-          My knowledge, <em>AI&apos;s speed</em>
+        <h2 className="section__title aiw__title">
+          My brain + AI, <em>the ultimate combo</em>
         </h2>
         <p className="section__lede">
-          I run VAPT with Claude Code agents I built for recon, triage and reporting. AI does the heavy lifting, I make
-          every call, and every finding is verified by me.
+          My experience decides where to look and what really matters. The Claude Code agents I built handle recon, triage
+          and reporting at machine speed. Together: faster tests, deeper coverage, and every finding still verified by me.
         </p>
       </header>
 

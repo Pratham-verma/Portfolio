@@ -4176,3 +4176,16 @@ html[data-booted] .boot {
     margin-right: 0.16rem;
   }
 }
+
+/* "My brain + AI, the ultimate combo" stays on one line: the second half is set smaller */
+.aiw__title {
+  white-space: nowrap;
+}
+.aiw__title em {
+  font-size: 0.68em;
+}
+@media (max-width: 820px) {
+  .aiw__title {
+    white-space: normal;
+  }
+}
