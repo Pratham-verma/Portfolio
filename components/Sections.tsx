@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { Fragment } from "react";
 import CertSlider from "./CertSlider";
 import { asset, blogs, journey, profile, skills, speakingPhotos, tools } from "@/lib/data";
 
@@ -41,6 +42,8 @@ export function Toolbox() {
   );
 }
 
+const latestCount = speakingPhotos.filter((p) => p.latest).length;
+
 export function Speaking() {
   return (
     <section className="section" id="speaking">
@@ -57,17 +60,23 @@ export function Speaking() {
       <p className="hand polaroids__note" data-reveal>
         <span>latest</span> manifestation came true: my college invited me back as a guest to share my journey
       </p>
-      {[speakingPhotos.filter((p) => p.latest), speakingPhotos.filter((p) => !p.latest)].map((group, g) => (
-        <div key={g} className={`polaroids${g ? "" : " polaroids--latest"}`} data-reveal>
-          {group.map((p, i) => (
-            <figure key={p.src} className="polaroid" style={{ "--r": `${(i % 2 ? 1 : -1) * (1 + (i % 3))}deg` } as React.CSSProperties}>
+      {/* row breaks: phones put the new photos on their own row, wider screens pull 2 older photos up beside them */}
+      <div className="polaroids" data-reveal>
+        {speakingPhotos.map((p, i) => (
+          <Fragment key={p.src}>
+            {i === latestCount && <span className="polaroids__break polaroids__break--narrow" aria-hidden />}
+            {i === latestCount + 2 && <span className="polaroids__break polaroids__break--wide" aria-hidden />}
+            <figure
+              className={`polaroid${p.latest ? " polaroid--latest" : ""}`}
+              style={{ "--r": `${(i % 2 ? 1 : -1) * (1 + (i % 3))}deg` } as React.CSSProperties}
+            >
               {p.latest && <span className="polaroid__new">new</span>}
               <img src={p.src} alt={p.caption} loading="lazy" />
               <figcaption className="hand">{p.caption}</figcaption>
             </figure>
-          ))}
-        </div>
-      ))}
+          </Fragment>
+        ))}
+      </div>
       <div className="wall" data-reveal>
         <p className="hand wall__note">achievements &amp; events wall 🏆</p>
         <a href={asset("achievements-hd.jpg")} target="_blank" rel="noopener noreferrer" title="Open full size">
