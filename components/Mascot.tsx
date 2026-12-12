@@ -6,7 +6,7 @@ import Character from "./Character";
 const TIPS = [
   "hey! this is me, the cartoon version 👋",
   "tip: reuse a password once, regret it forever.",
-  "I've tested 100+ apps. none of them were boring 😄",
+  "I've tested 80+ apps. none of them were boring 😄",
   "2FA is a seatbelt for your accounts. buckle up!",
   "psst… try typing `help` in the terminal below.",
   "if a link feels phishy, it probably is 🎣",
@@ -82,7 +82,7 @@ export default function Mascot() {
 
       <div className="st st-key" aria-hidden>
         <span className="st-key__top">
-          100+
+          80+
           <small>VAPT projects</small>
         </span>
       </div>

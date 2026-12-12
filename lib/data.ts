@@ -9,7 +9,7 @@ export const profile = {
   role: "Cybersecurity Expert",
   roles: ["Cybersecurity Expert", "Penetration Tester", "Public Speaker"],
   tagline: "Faster, smarter, end-to-end security: offensive expertise powered by AI.",
-  bio: "I blend offensive security with AI and automation to deliver faster, smarter, end-to-end security, backed by 100+ VAPT engagements across Web, Mobile, API, Network and more.",
+  bio: "I blend offensive security with AI and automation to deliver faster, smarter, end-to-end security, backed by 80+ VAPT engagements across Web, Mobile, API, Network and more.",
   location: "India",
   cv: asset("PrathamvermaCV.pdf"),
   photo: asset("Profile.png"),
@@ -21,7 +21,7 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "100+", label: "VAPT engagements" },
+  { value: "80+", label: "VAPT engagements" },
   { value: "5+", label: "industries secured" },
   { value: "10+", label: "talks & workshops" },
   { value: "6", label: "certifications" },

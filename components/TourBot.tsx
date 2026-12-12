@@ -14,7 +14,7 @@ type Msg = { from: "bot" | "me"; text: string; go?: { id: string; label: string 
 const QA: { q: string; a: string; go?: { id: string; label: string } }[] = [
   {
     q: "What does Pratham do?",
-    a: "He's a cybersecurity analyst. He combines offensive security with AI and automation for faster, end-to-end security. 100+ VAPT engagements across banking, energy, e-commerce, healthcare and IT.",
+    a: "He's a cybersecurity analyst. He combines offensive security with AI and automation for faster, end-to-end security. 80+ VAPT engagements across banking, energy, e-commerce, healthcare and IT.",
     go: { id: "work", label: "see his work" },
   },
   {
