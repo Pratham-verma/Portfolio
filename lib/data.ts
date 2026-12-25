@@ -24,7 +24,7 @@ export const stats = [
   { value: "80+", label: "VAPT engagements" },
   { value: "5+", label: "industries secured" },
   { value: "10+", label: "talks & workshops" },
-  { value: "6", label: "certifications" },
+  { value: "7", label: "certifications" },
   { value: "1+", label: "years in the field" },
 ];
 
@@ -197,6 +197,7 @@ export const speakingPhotos: { src: string; caption: string; latest?: boolean }[
 
 export const certs = [
   { name: "CEH v13", issuer: "EC-Council", id: "ECC6084397512", image: asset("cert1.png"), url: "https://drive.google.com/file/d/1Zc9NsA-Y2cHsh6tBqIyuXMgrALeREtO3/view?usp=sharing" },
+  { name: "CRTP", issuer: "Altered Security", id: "ADLID15989", image: asset("cert7.png"), url: "https://www.credential.net/1cf443f2-12f8-48e2-aae0-701320284fca#acc.bOo2cMW1" },
   { name: "CAP v2", issuer: "The SecOps Group", id: "11547511", image: asset("cert5.png"), url: "https://drive.google.com/file/d/1HvCjkyWIStgbAoBx6S75tzUvK_RggPwh" },
   { name: "CRTA", issuer: "CyberWarFare Labs", id: "6a24f9a90a96d50ef30cc759", image: asset("cert6.png"), url: "https://labs.cyberwarfare.live/credential/achievement/6a24f9a90a96d50ef30cc759" },
   { name: "API Penetration Testing", issuer: "APIsec University", id: "284f4aa3-635f-45f5-94a4-05894854bddc", image: asset("cert2.png"), url: "https://www.credly.com/badges/284f4aa3-635f-45f5-94a4-05894854bddc/public_url" },

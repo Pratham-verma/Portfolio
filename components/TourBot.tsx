@@ -29,7 +29,7 @@ const QA: { q: string; a: string; go?: { id: string; label: string } }[] = [
   },
   {
     q: "Is he certified?",
-    a: "Yep: CEH v13, CAP, CRTA, API Pentesting, Google Cybersecurity and Cisco Network Security. All verifiable.",
+    a: "Yep: CEH v13, CRTP, CAP, CRTA, API Pentesting, Google Cybersecurity and Cisco Network Security. All verifiable.",
     go: { id: "certs", label: "show the badges" },
   },
   {

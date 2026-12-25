@@ -1921,7 +1921,7 @@ html[data-booted] .boot {
   font-family: var(--font-mono), monospace;
   font-size: 9.4px;
   font-weight: 700;
-  letter-spacing: 1.2px;
+  letter-spacing: 0.62px;
 }
 .st-seal__core {
   font-size: 1.9em;

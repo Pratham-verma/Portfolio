@@ -120,7 +120,7 @@ export default function Mascot() {
             <path id="seal-path" d="M50 50m-37 0a37 37 0 1 1 74 0a37 37 0 1 1-74 0" />
           </defs>
           <text>
-            <textPath href="#seal-path">CERTIFIED · CEH v13 · CRTA · CAP ·</textPath>
+            <textPath href="#seal-path">CERTIFIED · CEH · CRTP · CRTA · CAP ·</textPath>
           </text>
         </svg>
         <span className="st-seal__core">🛡️</span>
